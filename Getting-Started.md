@@ -8,7 +8,7 @@ In order to get started, if you are an experienced yeoman developer, please, wor
 By following these instructions, you will be able to get your environment up and running.
 
 - brew install nvm
--- after installing nvm, follow the instructions to update your local profile appropriately
+    - after installing nvm, follow the instructions to update your local profile appropriately
 - nvm install stable
 - nvm use stable
 - npm install
